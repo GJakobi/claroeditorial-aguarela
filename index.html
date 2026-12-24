@@ -1309,6 +1309,8 @@
       document.querySelectorAll("a[data-checkout-cta]").forEach(function (link) {
         var url = new URL(link.href, window.location.href);
         incoming.forEach(function (value, key) {
+          // checkoutMode pertence ao link do checkout; nunca é sobrescrito pela URL da LP.
+          if (key === "checkoutMode" && url.searchParams.has("checkoutMode")) return;
           url.searchParams.set(key, value);
         });
         link.href = url.toString();
