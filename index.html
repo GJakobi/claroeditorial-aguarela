@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aguarela em 15 Minutos — Traço d'Água | Guia Prático para Principiantes</title>
+  <meta name="description" content="Pinta a tua primeira aguarela bonita em 15 minutos — mesmo que nunca tenhas pegado num pincel. Guia prático passo a passo em PT-PT com acesso imediato em PDF." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel (substituir {{META_PIXEL_ID}} pelo ID numérico antes de publicar) -->
+  <script>
+    (function() {
+      var PIXEL_ID = "{{META_PIXEL_ID}}";
+      var hasPixel = PIXEL_ID && PIXEL_ID.indexOf("{{") === -1;
+      if (hasPixel) {
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+        document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', PIXEL_ID);
+        fbq('track', 'PageView');
+      }
+      window.trackCheckoutClick = function() {
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'InitiateCheckout', {
+            value: 12.90,
+            currency: 'EUR',
+            content_name: 'Aguarela em 15 Minutos — Traço d\'Água',
+            content_type: 'product'
+          });
+        }
+      };
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --bg-alt: #F2ECE1;
+      --surface: #FFFFFF;
+      --indigo: #2B4C7E;
+      --indigo-dark: #1E375D;
+      --terracotta: #C86D51;
+      --terracotta-dark: #AE573D;
+      --sage: #58786A;
+      --ink: #1E232B;
+      --muted: #555E6B;
+      --border: #E5DDD0;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(30, 35, 43, 0.06);
+      --max: 1040px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: var(--indigo);
+      color: #F4F7FB;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 9px 16px;
+      letter-spacing: 0.01em;
+    }
+
+    /* Header */
+    .site-header {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 247, 242, 0.92);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--indigo), var(--sage));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 17px;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 19px;
+      color: var(--indigo);
+    }
+    .header-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--indigo);
+      text-decoration: none;
+      padding: 8px 14px;
+      border: 1px solid var(--indigo);
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .header-link:hover { background: var(--indigo); color: #fff; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 28px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(200, 109, 81, 0.28);
+      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+      width: 100%;
+      white-space: nowrap;
+    }
+    @media (max-width: 420px) {
+      .btn { font-size: 15px; padding-left: 14px; padding-right: 14px; }
+    }
+    .btn:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(174, 87, 61, 0.34);
+    }
+    @media (min-width: 640px) {
+      .btn-auto { width: auto; min-width: 310px; }
+    }
+
+    .micro-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 56px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 880px) {
+      .hero { padding: 64px 0 76px; }
+      .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 48px; }
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--indigo);
+      background: #E7EEF7;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 44px);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--indigo);
+    }
+    .price-nowrap { white-space: nowrap; }
+    .hero-copy { min-width: 0; }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .check-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #E6F0EC;
+      color: var(--sage);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 12px;
+      margin-top: 3px;
+    }
+    .hero-media {
+      position: relative;
+      background: var(--surface);
+      padding: 12px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    .hero-media img {
+      border-radius: 12px;
+      width: 100%;
+    }
+    .media-caption {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .bg-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head {
+      max-width: 700px;
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+    .section-head h2 {
+      font-size: clamp(26px, 4vw, 36px);
+      margin-bottom: 12px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 16.5px;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 768px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Comparison Visual */
+    .compare-box {
+      margin-top: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .compare-box img {
+      border-radius: 12px;
+      width: 100%;
+    }
+    .compare-labels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 14px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .compare-labels .bad { color: #8A4A3B; font-weight: 600; }
+    .compare-labels .good { color: var(--indigo); font-weight: 600; }
+
+    /* Step Strip */
+    .step-visual {
+      margin-bottom: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+    .step-visual img { border-radius: 12px; width: 100%; }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--indigo);
+      color: #fff;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+
+    /* Modules */
+    .module-list {
+      display: grid;
+      gap: 18px;
+    }
+    .module-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: grid;
+      gap: 8px;
+      box-shadow: var(--shadow);
+    }
+    .module-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #E7EEF7;
+      color: var(--indigo);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .pill-bonus {
+      background: #FCECE6;
+      color: var(--terracotta-dark);
+    }
+    .module-card.bonus {
+      border: 2px solid var(--terracotta);
+      background: #FFFDFB;
+    }
+    .module-card h3 { font-size: 21px; }
+    .module-card p { color: var(--muted); font-size: 15px; }
+
+    /* Gallery */
+    .gallery-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 880px) {
+      .gallery-wrap { grid-template-columns: 1.15fr 0.85fr; }
+    }
+    .gallery-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+    .gallery-frame img { border-radius: 12px; width: 100%; }
+    .project-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .project-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* For Who */
+    .for-card.yes { border-top: 4px solid var(--sage); }
+    .for-card.no { border-top: 4px solid #B8A99A; }
+    .for-list { list-style: none; display: grid; gap: 12px; margin-top: 14px; }
+    .for-list li { display: flex; gap: 10px; font-size: 15px; color: var(--muted); }
+    .for-list strong { color: var(--ink); }
+
+    /* Offer Box */
+    .offer-card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 2px solid var(--indigo);
+      border-radius: 24px;
+      padding: 36px 24px;
+      box-shadow: 0 18px 45px rgba(43, 76, 126, 0.12);
+      text-align: center;
+    }
+    @media (min-width: 640px) { .offer-card { padding: 44px 40px; } }
+    .offer-list {
+      list-style: none;
+      text-align: left;
+      max-width: 520px;
+      margin: 22px auto 26px;
+      display: grid;
+      gap: 11px;
+    }
+    .offer-list li { display: flex; gap: 10px; font-size: 15.5px; }
+    .price-anchor {
+      font-size: 16px;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+    .price-main {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(44px, 8vw, 58px);
+      font-weight: 700;
+      color: var(--indigo);
+      line-height: 1.05;
+      margin: 4px 0 8px;
+    }
+    .price-note {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .pay-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .pay-badge {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--indigo);
+      background: #F1F5FA;
+      border: 1px solid #D9E3F0;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    /* Guarantee */
+    .guarantee-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: center;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 640px) {
+      .guarantee-box { flex-direction: row; text-align: left; padding: 34px 36px; gap: 26px; }
+    }
+    .seal {
+      flex-shrink: 0;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      background: #E7EEF7;
+      border: 2px dashed var(--indigo);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--indigo);
+      font-weight: 700;
+    }
+    .seal span { font-family: 'Playfair Display', serif; font-size: 30px; line-height: 1; }
+    .seal small { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    details.faq-item summary {
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 20px;
+      color: var(--indigo);
+      font-weight: 700;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 44px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin: 12px 0;
+      flex-wrap: wrap;
+    }
+    .footer-links a { text-decoration: underline; }
+
+    /* Mobile Sticky CTA */
+    .mobile-sticky {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(250, 247, 242, 0.96);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 40;
+      backdrop-filter: blur(8px);
+    }
+    .mobile-sticky .m-price { font-size: 13px; color: var(--muted); line-height: 1.25; }
+    .mobile-sticky .m-price strong { display: block; font-size: 18px; color: var(--indigo); }
+    .mobile-sticky .btn { padding: 12px 18px; font-size: 15px; width: auto; flex: 1; }
+    @media (min-width: 768px) { .mobile-sticky { display: none; } }
+
+    /* Mobile first fold */
+    @media (max-width: 879px) {
+      .topbar { font-size: 12px; padding: 7px 12px; line-height: 1.35; }
+      .site-header { padding: 10px 0; }
+      .hero { padding: 14px 0 28px; }
+      .hero-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .hero-copy { display: contents; }
+      .hero-copy .eyebrow { order: 1; margin-bottom: 0; }
+      .hero h1 {
+        order: 2;
+        font-size: 28px;
+        margin-bottom: 0;
+      }
+      .hero-media { order: 3; padding: 8px; border-radius: 16px; }
+      .hero-media img { max-height: 228px; width: 100%; object-fit: cover; object-position: center; }
+      .media-caption { display: none; }
+      .hero-copy .btn { order: 4; }
+      .hero-sub { order: 5; margin-bottom: 14px; font-size: 16px; }
+      .hero-copy .check-list { order: 6; margin-bottom: 12px; }
+      .hero-copy .micro-note { order: 7; margin-top: 0; }
+    }
+
+    /* PDF preview carousel */
+    .pdf-preview { margin-top: 42px; }
+    .pdf-preview .section-head { margin-bottom: 22px; }
+    .carousel {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 10px;
+    }
+    .carousel-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 4px 18px;
+      scrollbar-width: thin;
+    }
+    .carousel-slide {
+      flex: 0 0 min(78vw, 300px);
+      scroll-snap-align: center;
+      margin: 0;
+    }
+    .page-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px;
+      box-shadow: var(--shadow);
+    }
+    .page-frame img {
+      width: 100%;
+      border-radius: 8px;
+      background: #fff;
+    }
+    .carousel-slide figcaption {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.4;
+    }
+    .carousel-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--indigo);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+    .carousel-btn:hover { background: #E7EEF7; }
+    .carousel-btn:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+    @media (min-width: 768px) {
+      .carousel { grid-template-columns: auto 1fr auto; }
+      .carousel-btn { display: grid; place-items: center; }
+      .carousel-slide { flex-basis: 280px; }
+    }
+
+    /* Legal modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 35, 43, 0.48);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px;
+      z-index: 80;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: min(720px, 100%);
+      max-height: min(86vh, 760px);
+      overflow: auto;
+      background: var(--surface);
+      border-radius: 18px 18px 12px 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(30, 35, 43, 0.18);
+      padding: 22px 20px 24px;
+    }
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .modal h2 { font-size: 26px; }
+    .modal-close {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 22px;
+      cursor: pointer;
+    }
+    .modal-close:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+    .modal h3 { font-size: 18px; margin: 16px 0 8px; }
+    .modal p, .modal li { color: var(--muted); font-size: 15px; }
+    .modal ul { padding-left: 18px; display: grid; gap: 6px; }
+    .footer-links button {
+      background: none;
+      border: 0;
+      padding: 0;
+      color: inherit;
+      font: inherit;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    @media (min-width: 640px) {
+      .modal-backdrop { align-items: center; }
+      .modal { border-radius: 18px; padding: 28px 28px 30px; }
+    }
+    body.modal-open { overflow: hidden; }
+  </style>
+</head>
+<meta property="og:site_name" content="Grok Build">
+<meta property="og:image" content="https://traco-dagua.apps.grok.bot/__cursor/preview-card.png?v=KOoNB_QS7kM8u7hNQVl7hu">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Traco Dagua">
+<meta name="twitter:card" content="summary_large_image"><body>
+  <div class="topbar">
+    Edição Digital em PT-PT · Acesso Imediato em PDF · Garantia Incondicional de 7 Dias
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Traço d'Água">
+        <span class="brand-mark">T</span>
+        <span class="brand-name">Traço d'Água</span>
+      </a>
+      <a href="#oferta" class="header-link">Ver oferta · <span class="price-nowrap">12,90 €</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Guia Prático Passo a Passo para Principiantes</span>
+          <h1>A tua primeira aguarela bonita em <em>15 minutos</em></h1>
+          <p class="hero-sub">
+            Mesmo que nunca tenhas pegado num pincel. Um método claro, em português de Portugal, para desligares do ecrã e pintares pequenas obras luminosas — sem saberes desenhar, sem material caro e sem esperares por uma tarde livre.
+          </p>
+          <ul class="check-list">
+            <li><span class="check-icon">✓</span><span>Termina uma aguarela digna de emoldurar em apenas <strong>15 minutos por dia</strong>.</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Não precisas de saber desenhar:</strong> inclui guias de posicionamento e moldes imprimíveis.</span></li>
+            <li><span class="check-icon">✓</span><span>Começa com o essencial: papel 300g, 6 cores básicas e 2 ou 3 pincéis económicos.</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Acesso imediato em PDF</strong> no telemóvel, tablet, computador ou pronto a imprimir em A4.</span></li>
+          </ul>
+          <a href="{{HOTMART_CHECKOUT_URL}}" class="btn btn-auto" data-checkout-cta onclick="trackCheckoutClick()">
+            Quero Começar Hoje por <span class="price-nowrap">12,90 €</span>
+          </a>
+          <p class="micro-note">
+            <span>Pagamento único (antes 39,00 €)</span> · <span>MB Way, Cartão ou PayPal</span> · <span>Garantia de 7 dias</span>
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img src="./assets/hero-guia-traco-dagua.jpg" alt="Guia digital Traço d'Água — Aguarela em 15 Minutos em tablet e folhas impressas com pincéis e aguarelas" />
+          <p class="media-caption">4 módulos em PDF + bónus imprimível desbloqueado no 7.º dia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOR / QUEBRA DE OBJEÇÕES -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Se já compraste tintas que ficaram na gaveta, o problema nunca foi falta de jeito.</h2>
+          <p>Quase toda a gente que tenta aprender aguarela sozinha trava nos mesmos três obstáculos — e todos têm uma solução prática.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">Objeção 1</span>
+            <h3>«Não sei desenhar»</h3>
+            <p>Na aguarela de 15 minutos não precisas de desenho académico. Mostramos exatamente onde pousar cada forma — e ainda podes transferir os moldes em linha fina diretamente para o papel.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Objeção 2</span>
+            <h3>«Não tenho tempo»</h3>
+            <p>Esperar por um sábado livre significa nunca pintar. Ao trabalhar em formato postal ou A5, terminas uma pintura completa num intervalo de 15 minutos ao fim do dia.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Objeção 3</span>
+            <h3>«A tinta borra toda e fica cor de lama»</h3>
+            <p>Não é falta de talento — é apenas excesso de água no pincel ou misturas erradas. Assim que dominas os 5 níveis de humidade e a paleta de 6 cores, a tinta passa a obedecer-te.</p>
+          </article>
+        </div>
+
+        <div class="compare-box">
+          <img src="./assets/antes-depois-principiante.jpg" alt="Comparação entre aguarela borrada sem controlo de água à esquerda e aguarela limpa e luminosa à direita" />
+          <div class="compare-labels">
+            <div class="bad">Sem método: água a mais, manchas duras e tons lamacentos</div>
+            <div class="good">Com o método Traço d'Água: degradés limpos, luz natural e bordas controladas</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTODO 3 PASSOS -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Como funciona o método dos 15 minutos</h2>
+          <p>Três passadas curtas e claras. O cronómetro só conta enquanto pintas — pousas o pincel enquanto o papel seca, sem pressa nem borrões.</p>
+        </div>
+
+        <div class="step-visual">
+          <img src="./assets/passo-a-passo-eucalipto.jpg" alt="Progressão em 3 passos de aguarela de eucalipto e lavanda: esboço leve, primeira aguada e acabamento final" />
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Posicionar (3 min)</h3>
+            <p>Risca apenas as linhas essenciais a lápis leve — ou transfere um dos moldes imprimíveis em 60 segundos. Sem receio de errar proporções.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Primeira aguada (6 min)</h3>
+            <p>Aplica os tons claros e deixa a água criar transições suaves por ti. Faz uma pequena pausa enquanto o papel perde o brilho.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Sombras e detalhes (6 min)</h3>
+            <p>Acrescenta profundidade com uma segunda camada limpa e finaliza os detalhes. Em 15 minutos tens uma peça pronta a assinar e emoldurar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VAIS RECEBER -->
+    <section class="bg-alt" id="modulos">
+      <div class="container">
+        <div class="section-head">
+          <h2>O que vais receber dentro do guia</h2>
+          <p>4 módulos completos em PDF disponíveis imediatamente após a compra, mais 1 bónus exclusivo desbloqueado no 7.º dia para consolidar o teu hábito de atelier.</p>
+        </div>
+
+        <div class="module-list">
+          <article class="module-card">
+            <div class="module-meta"><span class="pill">Módulo 1 · Acesso Imediato</span></div>
+            <h3>Materiais Essenciais e o Controlo da Água</h3>
+            <p>A lista mínima para comprar barato em Portugal sem cair em armadilhas de loja, porque o papel 300g faz toda a diferença, os 3 pincéis que realmente precisas, o mapa visual dos 5 níveis de humidade e o teu primeiro exercício guiado de 10 minutos.</p>
+          </article>
+
+          <article class="module-card">
+            <div class="module-meta"><span class="pill">Módulo 2 · Acesso Imediato</span></div>
+            <h3>Pinceladas, Degradés e Transições sem Manchas</h3>
+            <p>Húmido sobre húmido, húmido sobre seco, lavagem plana, lavagem degradê e a regra exata para evitar «couves-flores» e bordas duras — com 4 exercícios práticos de 15 minutos.</p>
+          </article>
+
+          <article class="module-card">
+            <div class="module-meta"><span class="pill">Módulo 3 · Acesso Imediato</span></div>
+            <h3>Paleta Inteligente e Misturas sem Cor Lama</h3>
+            <p>A regra das 6 cores essenciais, roda cromática prática, como misturar verdes botânicos naturais e sombras luminosas sem nunca tocar em tinta preta, mais o cartão de amostras pronto a imprimir.</p>
+          </article>
+
+          <article class="module-card">
+            <div class="module-meta"><span class="pill">Módulo 4 · Acesso Imediato</span></div>
+            <h3>8 Projetos Passo a Passo em 15 Minutos</h3>
+            <p>Oito pinturas completas com paleta exata, tempo por etapa, 4 passos detalhados e dicas de acabamento: folha de eucalipto, pôr do sol no mar, lavanda, montanhas em névoa, ramo de oliveira, limão siciliano, céu estrelado e barco minimalista.</p>
+          </article>
+
+          <article class="module-card bonus">
+            <div class="module-meta"><span class="pill pill-bonus">Bónus Exclusivo · Desbloqueado no 7.º Dia</span></div>
+            <h3>Caderno de Moldes Imprimíveis &amp; Checklists de Atelier</h3>
+            <p>Inclui o checklist de bancada em 60 segundos, o método de transferência de risco sem mesa de luz, a tabela rápida de correção de erros comuns e <strong>10 moldes botânicos e de paisagens em linha fina A4</strong> prontos a imprimir e pintar.</p>
+          </article>
+        </div>
+
+        <div class="pdf-preview" id="por-dentro">
+          <div class="section-head">
+            <h2>Veja o guia por dentro — páginas reais dos PDFs</h2>
+            <p>Desliza ou usa as setas para folhear páginas verdadeiras dos módulos e do bónus imprimível.</p>
+          </div>
+          <div class="carousel" data-carousel>
+            <button class="carousel-btn" type="button" data-carousel-prev aria-label="Página anterior">‹</button>
+            <div class="carousel-track" tabindex="0" aria-label="Pré-visualização das páginas do guia">
+              <figure class="carousel-slide">
+                <div class="page-frame">
+                  <img src="./assets/preview-modulo-1.jpg" alt="Página real do Módulo 1 com o kit mínimo de materiais em Portugal" loading="lazy" width="992" height="1404" />
+                </div>
+                <figcaption>Módulo 1 — Kit mínimo de materiais em Portugal por menos de 20 €</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <div class="page-frame">
+                  <img src="./assets/preview-modulo-2.jpg" alt="Página real do Módulo 2 com as pinceladas base e o controlo de degradés" loading="lazy" width="992" height="1404" />
+                </div>
+                <figcaption>Módulo 2 — Pinceladas base e controlo de degradés</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <div class="page-frame">
+                  <img src="./assets/preview-modulo-3.jpg" alt="Página real do Módulo 3 com a regra das 6 cores essenciais e a roda cromática" loading="lazy" width="992" height="1404" />
+                </div>
+                <figcaption>Módulo 3 — A regra das 6 cores essenciais + roda cromática</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <div class="page-frame">
+                  <img src="./assets/preview-modulo-4.jpg" alt="Página real do Módulo 4 com o projeto Folha de Eucalipto passo a passo" loading="lazy" width="992" height="1404" />
+                </div>
+                <figcaption>Módulo 4 — Primeiras obras passo a passo em 15 minutos</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <div class="page-frame">
+                  <img src="./assets/preview-bonus-moldes.jpg" alt="Página real do bónus com o molde A4 do ramo de eucalipto" loading="lazy" width="992" height="1404" />
+                </div>
+                <figcaption>Bónus — Moldes A4 prontos a imprimir e transferir</figcaption>
+              </figure>
+            </div>
+            <button class="carousel-btn" type="button" data-carousel-next aria-label="Página seguinte">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>O que vais conseguir pintar já na primeira semana</h2>
+          <p>Projetos desenhados em formato compacto para caberem num postal, num cartão de aniversário ou numa moldura simples em casa.</p>
+        </div>
+
+        <div class="gallery-wrap">
+          <div class="gallery-frame">
+            <img src="./assets/galeria-obras-15min.jpg" alt="Seis postais em aguarela pintados em 15 minutos: pôr do sol no mar, montanhas em névoa, lavanda, limão siciliano, céu estrelado e barco minimalista" />
+          </div>
+          <div>
+            <h3 class="serif" style="font-size: 25px; margin-bottom: 10px;">8 projetos completos incluídos no Módulo 4</h3>
+            <p style="color: var(--muted); font-size: 15.5px;">Cada projeto vem com a lista de cores exata, o tempo de cada etapa e os cuidados principais para não borrares a folha:</p>
+            <div class="project-chips">
+              <div class="project-chip">1. Folha de Eucalipto</div>
+              <div class="project-chip">2. Pôr do Sol no Mar</div>
+              <div class="project-chip">3. Ramo de Lavanda</div>
+              <div class="project-chip">4. Montanhas em Névoa</div>
+              <div class="project-chip">5. Ramo de Oliveira</div>
+              <div class="project-chip">6. Limão Siciliano</div>
+              <div class="project-chip">7. Céu Estrelado</div>
+              <div class="project-chip">8. Barco Minimalista</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUEM É / NÃO É -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Este guia é para ti?</h2>
+          <p>Preferimos ser totalmente transparentes antes de comprares.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card for-card yes">
+            <h3>É para ti se…</h3>
+            <ul class="for-list">
+              <li><span class="check-icon">✓</span><span><strong>Estás a começar do zero</strong> ou tentaste sozinho e a tinta ficou toda borrada.</span></li>
+              <li><span class="check-icon">✓</span><span>Queres um <strong>ritual criativo de 15 minutos</strong> para relaxar longe do telemóvel e do trabalho.</span></li>
+              <li><span class="check-icon">✓</span><span>Gostavas de oferecer <strong>postais, marcadores e pequenos quadros</strong> pintados por ti.</span></li>
+              <li><span class="check-icon">✓</span><span>Preferes instruções visuais, claras e em <strong>português de Portugal</strong>.</span></li>
+            </ul>
+          </div>
+
+          <div class="card for-card no">
+            <h3>Não é para ti se…</h3>
+            <ul class="for-list">
+              <li><span style="color:#9A6B5C;font-weight:700;">✕</span><span>Procuras um curso universitário de belas-artes com dezenas de horas de teoria académica.</span></li>
+              <li><span style="color:#9A6B5C;font-weight:700;">✕</span><span>Queres receber um livro físico pelos correios (esta edição é <strong>100% digital em PDF</strong>, com entrega imediata).</span></li>
+              <li><span style="color:#9A6B5C;font-weight:700;">✕</span><span>Já pintas aguarela realista avançada há vários anos.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCO DE OFERTA -->
+    <section id="oferta">
+      <div class="container">
+        <div class="offer-card">
+          <span class="eyebrow">Edição Completa · Acesso Vitalício</span>
+          <h2 class="serif" style="font-size: clamp(26px, 4vw, 34px); margin-bottom: 8px;">Aguarela em 15 Minutos</h2>
+          <p style="color: var(--muted);">Guia Prático Passo a Passo para Principiantes — Traço d'Água</p>
+
+          <ul class="offer-list">
+            <li><span class="check-icon">✓</span><span><strong>Módulo 1 (PDF):</strong> Materiais Essenciais e o Controlo da Água</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Módulo 2 (PDF):</strong> Pinceladas, Degradés e Transições sem Manchas</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Módulo 3 (PDF):</strong> Paleta Inteligente e Misturas sem Cor Lama</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Módulo 4 (PDF):</strong> 8 Projetos Passo a Passo em 15 Minutos</span></li>
+            <li><span class="check-icon">✓</span><span><strong>Bónus D+7 (PDF):</strong> 10 Moldes A4 Imprimíveis + Checklists de Atelier</span></li>
+          </ul>
+
+          <div class="price-anchor">Valor normal: 39,00 €</div>
+          <div class="price-main">12,90 €</div>
+          <p class="price-note">Pagamento único em euros (€) · Sem mensalidades · Acesso imediato por e-mail</p>
+
+          <a href="{{HOTMART_CHECKOUT_URL}}" class="btn" data-checkout-cta onclick="trackCheckoutClick()">
+            Descarregar Agora por <span class="price-nowrap">12,90 €</span>
+          </a>
+
+          <div class="pay-badges" aria-label="Métodos de pagamento seguros">
+            <span class="pay-badge">Checkout Seguro Hotmart</span>
+            <span class="pay-badge">MB Way</span>
+            <span class="pay-badge">Cartão (EUR)</span>
+            <span class="pay-badge">PayPal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="guarantee-box">
+          <div class="seal" aria-hidden="true">
+            <span>7</span>
+            <small>Dias</small>
+          </div>
+          <div>
+            <h2 class="serif" style="font-size: 26px; margin-bottom: 8px;">Garantia Incondicional de 7 Dias</h2>
+            <p style="color: var(--muted); font-size: 15.5px;">
+              Descarrega os 4 módulos hoje, prepara a tua mesa e experimenta os primeiros exercícios de 15 minutos. Se sentires que o guia não é para ti, basta pedir o reembolso diretamente na Hotmart no prazo de 7 dias e devolvemos <strong>100% dos 12,90 €</strong> — sem perguntas nem burocracia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Perguntas Frequentes</h2>
+          <p>Tudo o que precisas de saber antes de começar a pintar hoje.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Nunca peguei num pincel. Este guia funciona mesmo para principiantes absolutos?</summary>
+            <p>Sim. O Módulo 1 começa mesmo do zero: como escolher papel e pincéis sem gastar muito, como controlar a água no pincel e como fazer as primeiras lavagens sem stress.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Não sei desenhar. Isso vai impedir-me de pintar?</summary>
+            <p>De todo. Cada projeto usa formas simples com indicação de posição — e no Bónus Imprimível recebes 10 moldes em linha fina A4 prontos a transferir para o teu papel de aguarela.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quanto preciso de gastar em material para começar?</summary>
+            <p>Muito pouco. No Módulo 1 mostramos exatamente o kit mínimo (bloco 300g, 6 cores essenciais e 2 ou 3 pincéis redondos) e onde encontrar material económico em Portugal, por menos de 20 €.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como recebo os PDFs depois de pagar?</summary>
+            <p>Logo após a confirmação do pagamento pela Hotmart, recebes um e-mail automático com o teu acesso imediato aos 4 módulos em PDF. Podes ler no telemóvel, tablet ou computador, ou imprimir em A4. O Bónus de Moldes e Checklists desbloqueia automaticamente no 7.º dia na mesma área de acesso.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>É um livro físico enviado pelo correio?</summary>
+            <p>Não. É um produto 100% digital em formato PDF de alta qualidade, o que te permite descarregar na hora, sem custos de envio nem esperas.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Que métodos de pagamento estão disponíveis em Portugal?</summary>
+            <p>O checkout seguro da Hotmart aceita pagamento em euros (€) por MB Way, cartão de crédito/débito e PayPal.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>E se eu comprar e achar que não é para mim?</summary>
+            <p>Estás protegido pela garantia incondicional de 7 dias. Basta solicitar o reembolso dentro desse prazo na plataforma Hotmart e recebes 100% do valor pago de volta.</p>
+          </details>
+        </div>
+
+        <div style="text-align: center; margin-top: 34px;">
+          <a href="{{HOTMART_CHECKOUT_URL}}" class="btn btn-auto" data-checkout-cta onclick="trackCheckoutClick()">
+            Quero o Guia Completo por <span class="price-nowrap">12,90 €</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="font-weight: 600; color: var(--ink);">Traço d'Água · Aguarela em 15 Minutos</p>
+      <p style="margin-top: 6px; max-width: 660px; margin-left: auto; margin-right: auto;">
+        Produto 100% digital (PDFs descarregáveis) entregue através da plataforma Hotmart. Os resultados variam consoante a prática de cada leitor. Este site não é afiliado nem patrocinado pela Meta Platforms, Inc.
+      </p>
+      <div class="footer-links">
+        <a href="#faq">Perguntas Frequentes</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#por-dentro">Ver o guia por dentro</a>
+        <button type="button" data-open-modal="privacidade">Política de Privacidade</button>
+        <button type="button" data-open-modal="termos">Termos de Utilização</button>
+        <a data-config-mailto href="mailto:contacto@claroeditorial.com">Contacto</a>
+      </div>
+      <p>© 2026 <span data-config="siteName">Traço d'Água</span> · <span data-config="siteDomain">tracodagua.pt</span>. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky CTA -->
+  <div class="mobile-sticky">
+    <div class="m-price">
+      <span>Edição Digital PDF</span>
+      <strong class="price-nowrap">12,90 €</strong>
+    </div>
+    <a href="{{HOTMART_CHECKOUT_URL}}" class="btn" data-checkout-cta onclick="trackCheckoutClick()">
+      Começar Agora
+    </a>
+  </div>
+
+  <div class="modal-backdrop" id="modal-privacidade" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="privacidade-titulo">
+      <div class="modal-head">
+        <h2 id="privacidade-titulo">Política de Privacidade</h2>
+        <button class="modal-close" type="button" data-close-modal aria-label="Fechar política de privacidade">×</button>
+      </div>
+      <p>Esta política explica como o site <span data-config="siteDomain">tracodagua.pt</span> trata dados pessoais, em conformidade com o Regulamento Geral sobre a Proteção de Dados (RGPD).</p>
+      <h3>Responsável pelo tratamento</h3>
+      <p>O responsável é <span data-config="siteName">Traço d'Água</span>. Para questões de privacidade, escreve para <a data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="contactEmail">contacto@claroeditorial.com</span></a>.</p>
+      <h3>Que dados tratamos</h3>
+      <ul>
+        <li>Dados de navegação e cookies técnicos necessários ao funcionamento do site.</li>
+        <li>Dados de medição de anúncios, se o Meta Pixel estiver ativo, como páginas vistas e cliques nos botões de compra.</li>
+        <li>Dados de compra tratados pela Hotmart, incluindo nome, e-mail e informação de pagamento. Não armazenamos dados de cartão neste site.</li>
+      </ul>
+      <h3>Pagamentos Hotmart</h3>
+      <p>O checkout e a entrega dos PDFs são processados pela plataforma Hotmart. A Hotmart trata os dados necessários à faturação, ao pagamento e ao envio do acesso, segundo a sua própria política de privacidade.</p>
+      <h3>Meta Pixel e cookies</h3>
+      <p>Quando o identificador do Meta Pixel estiver configurado, o site pode carregar o pixel da Meta Platforms, Inc. para medir visitas e o início do checkout em campanhas. Podes bloquear cookies e píxeis nas definições do teu browser. Este site não é afiliado nem patrocinado pela Meta Platforms, Inc.</p>
+      <h3>Os teus direitos RGPD</h3>
+      <p>Podes pedir acesso, retificação, apagamento, limitação, oposição e portabilidade dos teus dados, e retirar o consentimento quando o tratamento se baseie nele. Também podes apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD). Para exercer estes direitos, contacta <a data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="contactEmail">contacto@claroeditorial.com</span></a>.</p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-termos" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="termos-titulo">
+      <div class="modal-head">
+        <h2 id="termos-titulo">Termos de Utilização</h2>
+        <button class="modal-close" type="button" data-close-modal aria-label="Fechar termos de utilização">×</button>
+      </div>
+      <p>Estes termos aplicam-se à compra e utilização do guia digital Aguarela em 15 Minutos, de <span data-config="siteName">Traço d'Água</span>, no site <span data-config="siteDomain">tracodagua.pt</span>.</p>
+      <h3>Produto e entrega digital</h3>
+      <p>O produto é 100% digital, em PDF. Após a confirmação do pagamento na Hotmart, recebes um e-mail com acesso imediato aos 4 módulos. O bónus de moldes e checklists desbloqueia no 7.º dia na mesma área de acesso. Não há envio físico.</p>
+      <h3>Garantia de 7 dias</h3>
+      <p>Tens uma garantia incondicional de 7 dias. Se o guia não for para ti, pede o reembolso diretamente na Hotmart dentro desse prazo e recebes 100% do valor pago, 12,90 €.</p>
+      <h3>Uso pessoal</h3>
+      <p>A licença é pessoal e intransmissível. Podes ler, imprimir e usar os PDFs e moldes para a tua prática. Não podes revender, partilhar publicamente, nem redistribuir os ficheiros.</p>
+      <h3>Contacto</h3>
+      <p>Para questões sobre estes termos, escreve para <a data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="contactEmail">contacto@claroeditorial.com</span></a>.</p>
+    </div>
+  </div>
+
+  <script>
+    /* Contacto e domínio: alterar apenas aqui quando o site migrar. */
+    window.SITE_CONFIG = {
+      contactEmail: "contacto@claroeditorial.com",
+      siteDomain: "tracodagua.pt",
+      siteName: "Traço d'Água"
+    };
+
+    (function () {
+      var cfg = window.SITE_CONFIG;
+      document.querySelectorAll("[data-config]").forEach(function (el) {
+        var key = el.getAttribute("data-config");
+        if (cfg[key]) el.textContent = cfg[key];
+      });
+      document.querySelectorAll("[data-config-mailto]").forEach(function (el) {
+        el.setAttribute("href", "mailto:" + cfg.contactEmail);
+      });
+
+      var carousel = document.querySelector("[data-carousel]");
+      if (carousel) {
+        var track = carousel.querySelector(".carousel-track");
+        var prev = carousel.querySelector("[data-carousel-prev]");
+        var next = carousel.querySelector("[data-carousel-next]");
+        function slideBy(dir) {
+          var slide = track.querySelector(".carousel-slide");
+          var amount = slide ? slide.getBoundingClientRect().width + 16 : 280;
+          track.scrollBy({ left: dir * amount, behavior: "smooth" });
+        }
+        prev.addEventListener("click", function () { slideBy(-1); });
+        next.addEventListener("click", function () { slideBy(1); });
+      }
+
+      var lastFocus = null;
+      function openModal(name) {
+        var backdrop = document.getElementById("modal-" + name);
+        if (!backdrop) return;
+        lastFocus = document.activeElement;
+        backdrop.hidden = false;
+        backdrop.classList.add("open");
+        document.body.classList.add("modal-open");
+        var closeBtn = backdrop.querySelector("[data-close-modal]");
+        if (closeBtn) closeBtn.focus();
+      }
+      function closeModal(backdrop) {
+        if (!backdrop) return;
+        backdrop.classList.remove("open");
+        backdrop.hidden = true;
+        if (!document.querySelector(".modal-backdrop.open")) {
+          document.body.classList.remove("modal-open");
+        }
+        if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+      }
+      document.querySelectorAll("[data-open-modal]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(btn.getAttribute("data-open-modal"));
+        });
+      });
+      document.querySelectorAll(".modal-backdrop").forEach(function (backdrop) {
+        backdrop.addEventListener("click", function (event) {
+          if (event.target === backdrop) closeModal(backdrop);
+        });
+        var closeBtn = backdrop.querySelector("[data-close-modal]");
+        if (closeBtn) closeBtn.addEventListener("click", function () { closeModal(backdrop); });
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        document.querySelectorAll(".modal-backdrop.open").forEach(closeModal);
+      });
+    })();
+  </script>
+</body>
+</html>
